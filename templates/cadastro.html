@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cadastro</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css')}}">
+</head>
+<body>
+    <div class="container">
+        <h2>Novo Cadastro</h2>
+        <form action="/salvar" method="post"> 
+        <label for="Campo_nome">Nome Princípal</label>
+        <input type="text" id="Campo_nome" placeholder="Digite seu Nome..." required>
+
+        <label for="Campo_info">Informações</label>
+        <input type="text" id="Campo_info" name="Campo_info" placeholder="Digite uma Informação..." required>
+
+        <button type="submit">salvar</button>
+        </form>
+
+        <hr>
+        <a href="/">Voltar para a página anterior</a>
+    </div>
+    
+</body>
+</html>
